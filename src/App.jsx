@@ -10,6 +10,7 @@ import {
   CATEGORY_DETAILS, COMMUNITY_GROUPS, COPY, NEWS_ITEMS, QA_ITEMS,
   RESOURCES, SUBJECTS, TEACHER_RATINGS, VIDEOS
 } from './data/platformData';
+import { Analytics } from '@vercel/analytics/react';
 import TestModal from './components/TestModal';
 import TelegramPdfPage from './components/TelegramPdfPage';
 import { ProfilePage, RatingsPage } from './components/ProfileAndAdmin';
@@ -310,6 +311,7 @@ function App() {
       >
         <CircleHelp size={21}/>
       </button>
+      <Analytics />
     </div>
   );
 }
