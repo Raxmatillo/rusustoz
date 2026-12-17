@@ -28,10 +28,30 @@ const NAV_ITEMS = [
   ['news', 'Yangiliklar', FileText],
 ];
 
+const ROUTE_TITLES = {
+  home: 'RUSUSTOZ.UZ — Pedagoglar uchun yagona elektron ta’lim platformasi',
+  tests: 'Attestatsiya va test markazi | RUSUSTOZ.UZ',
+  pedagogy: 'Pedagogika va psixologiya | RUSUSTOZ.UZ',
+  mastery: 'Pedagogik mahorat | RUSUSTOZ.UZ',
+  russian: 'Rus tili markazi | RUSUSTOZ.UZ',
+  'telegram-pdf': 'Telegram testlarini PDFga aylantirish (@RusUstozPDFBot) | RUSUSTOZ.UZ',
+  library: 'Elektron kutubxona | RUSUSTOZ.UZ',
+  videos: 'Videodarslar va seminarlar | RUSUSTOZ.UZ',
+  ratings: 'O‘qituvchilar reytingi va tanlovlar | RUSUSTOZ.UZ',
+  community: 'Pedagoglar hamjamiyati va Savol-javob | RUSUSTOZ.UZ',
+  news: 'Yangiliklar va qarorlar | RUSUSTOZ.UZ',
+  profile: 'Shaxsiy kabinet | RUSUSTOZ.UZ',
+};
+
+const getPageFromPath = () => {
+  const slug = window.location.pathname.replace(/^\/+|\/+$/g, '');
+  return slug && ROUTE_TITLES[slug] ? slug : 'home';
+};
+
 function App() {
   const [theme, setTheme] = useState(() => (localStorage.getItem('ru-theme') === 'dark' ? 'dark' : 'light'));
   const [lang, setLang] = useState(() => (localStorage.getItem('ru-lang') === 'ru' ? 'ru' : 'uz'));
-  const [page, setPage] = useState('home');
+  const [page, setPage] = useState(getPageFromPath);
   const [mobileMenu, setMobileMenu] = useState(false);
   const [search, setSearch] = useState('');
   const [testModal, setTestModal] = useState({ open: false, subject: 'all' });
@@ -69,12 +89,26 @@ function App() {
     return () => clearTimeout(id);
   }, [toast]);
 
+  useEffect(() => {
+    document.title = ROUTE_TITLES[page] || ROUTE_TITLES.home;
+  }, [page]);
+
+  useEffect(() => {
+    const onPop = () => setPage(getPageFromPath());
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+
   const filteredResources = useMemo(
     () => RESOURCES.filter(x => (x.title + x.category + x.type + x.format).toLowerCase().includes(search.toLowerCase())),
     [search]
   );
 
   const go = (id) => {
+    const targetPath = id === 'home' ? '/' : `/${id}`;
+    if (window.location.pathname !== targetPath) {
+      window.history.pushState({}, '', targetPath);
+    }
     setPage(id);
     setMobileMenu(false);
     window.scrollTo({ top: 0, behavior: 'smooth' });
