@@ -32,52 +32,52 @@ export const QUESTION_BANK = [
   {
     id: 1,
     subject: 'pedagogy',
-    topic: 'Ta’lim yondashuvlari',
-    q: 'Ta’lim jarayonida o‘quvchining individual xususiyatlarini hisobga olish qaysi yondashuvga xos?',
-    a: ['Differensial yondashuv', 'Reproduktiv yondashuv', 'Avtoritar yondashuv', 'Faqat frontal yondashuv'],
+    topic: 'Подходы в обучении',
+    q: 'Какой подход в обучении предполагает учёт индивидуальных особенностей и потребностей каждого ученика?',
+    a: ['Дифференцированный подход', 'Репродуктивный подход', 'Авторитарный подход', 'Фронтальный подход'],
     correct: 0,
-    explain: 'Differensial yondashuv o‘quvchilarning qobiliyati, ehtiyoji va o‘zlashtirish sur’atidagi farqlarni hisobga oladi.'
+    explain: 'Дифференцированный подход учитывает способности, интересы и темп усвоения материала каждым учащимся.'
   },
   {
     id: 2,
     subject: 'mastery',
-    topic: 'Baholash tizimi',
-    q: 'Formativ baholashning asosiy vazifasi nima?',
-    a: ['Faqat yakuniy baho qo‘yish', 'O‘quv jarayonida rivojlanish uchun qayta aloqa berish', 'O‘quvchilarni saralash', 'Davomatni aniqlash'],
+    topic: 'Система оценивания',
+    q: 'Какова основная цель формативного (текущего) оценивания?',
+    a: ['Выставление итоговой оценки за четверть', 'Обеспечение обратной связи для развития в процессе обучения', 'Ранжирование учащихся по баллам', 'Контроль посещаемости'],
     correct: 1,
-    explain: 'Formativ baholash o‘qish davomida o‘quvchiga o‘z rivojlanishini tushunish va yaxshilashga yordam beradi.'
+    explain: 'Формативное оценивание помогает ученику и учителю корректировать учебный процесс через своевременную обратную связь.'
   },
   {
     id: 3,
     subject: 'pedagogy',
-    topic: 'Yosh psixologiyasi',
-    q: '“Yaqin rivojlanish zonasi” tushunchasi qaysi olim bilan bog‘liq?',
-    a: ['J. Piaje', 'L. S. Vigotskiy', 'B. Blum', 'A. Maslou'],
+    topic: 'Возрастная психология',
+    q: 'Кто из учёных ввёл понятие «зона ближайшего развития»?',
+    a: ['Ж. Пиаже', 'Л. С. Выготский', 'Б. Блум', 'А. Маслоу'],
     correct: 1,
-    explain: 'Yaqin rivojlanish zonasi L. S. Vigotskiy tomonidan ishlab chiqilgan bo‘lib, o‘quvchining ko‘mak bilan bajara oladigan imkoniyatlarini anglatadi.'
+    explain: 'Понятие «зона ближайшего развития» разработал Л. С. Выготский — это область задач, которые ребёнок может выполнить с помощью взрослого.'
   },
   {
     id: 4,
     subject: 'mastery',
-    topic: 'Dars bosqichlari',
-    q: 'Darsning refleksiya bosqichida asosan nima amalga oshiriladi?',
-    a: ['Yangi mavzu bayoni', 'Uy vazifasini tekshirish', 'O‘quv faoliyati va natijalarini tahlil qilish', 'Davomat olish'],
+    topic: 'Этапы урока',
+    q: 'Что осуществляется на этапе рефлексии в современном уроке?',
+    a: ['Объяснение нового материала', 'Проверка домашнего задания', 'Осмысление учащимися собственной деятельности и результатов', 'Перекличка учащихся'],
     correct: 2,
-    explain: 'Refleksiya bosqichida o‘quvchilar o‘z faoliyati, o‘rganganlari va qiyinchiliklarini tahlil qiladilar.'
+    explain: 'На этапе рефлексии учащиеся анализируют, чему они научились, какие трудности возникли и как их преодолеть.'
   },
   {
     id: 5,
     subject: 'mastery',
-    topic: 'Kompetensiyaviy yondashuv',
-    q: 'Kompetensiyaviy yondashuv nimaga yo‘naltirilgan?',
-    a: ['Faqat ma’lumot yodlashga', 'Bilimni amaliy vaziyatlarda qo‘llashga', 'Faqat yozma nazoratga', 'Dars vaqtini qisqartirishga'],
+    topic: 'Компетентностный подход',
+    q: 'На что направлен компетентностный подход в образовании?',
+    a: ['Только на заучивание правил', 'На применение знаний и умений в реальных практических ситуациях', 'На сокращение времени урока', 'Только на письменный контроль'],
     correct: 1,
-    explain: 'Kompetensiyaviy yondashuv bilim, ko‘nikma va malakalarni real hayotiy vaziyatlarda qo‘llash qobiliyatini rivojlantiradi.'
+    explain: 'Компетентностный подход формирует способность применять полученные знания на практике и в жизненных ситуациях.'
   },
   {
     id: 6,
     subject: 'russian',
-    topic: 'Tilshunoslik asoslari',
+    topic: 'Основы языкознания',
     q: 'Как называется наука о языке?',
     a: ['Литература', 'Лингвистика', 'История', 'Педагогика'],
     correct: 1,
@@ -86,17 +86,17 @@ export const QUESTION_BANK = [
   {
     id: 7,
     subject: 'russian',
-    topic: 'Morfologiya',
+    topic: 'Морфология',
     q: 'Какая часть речи обозначает предмет и отвечает на вопросы кто? что?',
-    a: ['Глагол', 'Наречие', 'Существительное', 'Прилагательное'],
+    a: ['Глагол', 'Наречие', 'Имя существительное', 'Имя прилагательное'],
     correct: 2,
     explain: 'Имя существительное обозначает предмет и отвечает на вопросы кто? или что?.'
   },
   {
     id: 8,
     subject: 'russian',
-    topic: 'Fonetika',
-    q: 'Сколько гласных звуков в русском языке?',
+    topic: 'Фонетика',
+    q: 'Сколько основных гласных звуков в русском языке?',
     a: ['10', '6', '8', '12'],
     correct: 1,
     explain: 'В русском языке 10 гласных букв, но 6 основных гласных звуков: [а], [о], [у], [э], [и], [ы].'
@@ -104,7 +104,7 @@ export const QUESTION_BANK = [
   {
     id: 9,
     subject: 'russian',
-    topic: 'Sintaksis',
+    topic: 'Синтаксис',
     q: 'Укажите грамматическую основу предложения: «Учитель объясняет новую тему».',
     a: ['объясняет тему', 'новую тему', 'Учитель объясняет', 'Учитель тему'],
     correct: 2,
@@ -113,11 +113,29 @@ export const QUESTION_BANK = [
   {
     id: 10,
     subject: 'pedagogy',
-    topic: 'Didaktika tamoyillari',
-    q: 'O‘quv materialini oddiydan murakkabga qarab bayon qilish qaysi didaktik tamoyilga kiradi?',
-    a: ['Ko‘rgazmalilik tamoyili', 'Izchillik va tizimlilik tamoyili', 'Onglilik tamoyili', 'Mustaqillik tamoyili'],
+    topic: 'Принципы дидактики',
+    q: 'К какому дидактическому принципу относится изложение учебного материала от простого к сложному?',
+    a: ['Принцип наглядности', 'Принцип систематичности и последовательности', 'Принцип сознательности', 'Принцип самостоятельности'],
     correct: 1,
-    explain: 'Izchillik va tizimlilik tamoyili bilimlarning mantiqiy ketma-ketlikda, oddiydan murakkabga o‘tib berilishini ta’minlaydi.'
+    explain: 'Принцип систематичности и последовательности обеспечивает логическое построение обучения от простого к сложному.'
+  },
+  {
+    id: 11,
+    subject: 'russian',
+    topic: 'Лексикология',
+    q: 'Как называются слова, близкие по значению, но разные по звучанию и написанию?',
+    a: ['Антонимы', 'Омонимы', 'Синонимы', 'Паронимы'],
+    correct: 2,
+    explain: 'Синонимы — это слова одной части речи, близкие или тождественные по лексическому значению (например: смелый — храбрый).'
+  },
+  {
+    id: 12,
+    subject: 'mastery',
+    topic: 'Интерактивные методы',
+    q: 'Какой приём критического мышления помогает структурировать известную и новую информацию в виде таблицы «Знаю — Хочу узнать — Узнал»?',
+    a: ['Кластер', 'Синквейн', 'ЗХУ (INSERT)', 'Мозговой штурм'],
+    correct: 2,
+    explain: 'Таблица ЗХУ («Знаю — Хочу узнать — Узнал») активизирует познавательную деятельность учащихся и развивает навыки самоанализа.'
   },
 ];
 

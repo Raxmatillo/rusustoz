@@ -239,8 +239,7 @@ function App() {
             <b>Aloqa va Mualliflar</b>
             <span>info@rusustoz.uz</span>
             <span>@RusUstozPDFBot</span>
-            <span>Ustoz: <strong>Islombek G‘afforov</strong></span>
-            <span>Dasturchi: <strong>Raxmatullo Shermatov</strong></span>
+            <span><a href="https://t.me/domla56">Islombek G'afforov</a></span>
           </div>
         </div>
         <div className="footer-bottom">
